@@ -1,0 +1,6 @@
+#include 
+
+struct struct
+{
+    /* data */
+};
